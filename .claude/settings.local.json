@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest karan-maikoe-app --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --turbopack)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(mkdir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
